@@ -120,29 +120,14 @@ This combination improves the connection between vehicles and navigation systems
 
 # Futuristic Aspects of ADAS
 
-ADAS is a continuously evolving ecosystem that can accommodate various developments. The systems demand higher reliability, cost efficiencies, and shorter development cycles. SAE defines the levels of driving automation according to the developmental processes of driver assistance and vehicle autonomy.
+ADAS is a continuously evolving ecosystem that can accommodate various developments. The systems demand higher reliability, cost efficiencies, and shorter development cycles. SAE defines the levels of driving automation according to the developmental processes of driver assistance and vehicle autonomy as shown in the table below. 
 
-## Level 0
-
-The vehicle controls are entirely manual. The driver performs all driving tasks, such as steering, acceleration, braking, etc.  
-
-## Level 1
-
-This level is the lowest level of vehicle automation, where the vehicle features a single automated system. This level has a minor level of driving assistance available in the car.  
-
-## Level 2
-
-With level 2 comes partial driving automation and the essential aspects of ADAS. The vehicle can handle and control steering, acceleration, and braking. The driver can monitor and take control of all the actions.
-
-## Level 3
-
-This level introduces conditional driving automation with environmental detection capabilities. The vehicle can perform most driving tasks but still requires manual override. 
-
-## Level 4
-
-The level of driving automation is higher, with the vehicle executing all operating functions under specific circumstances. Geofencing is a requirement, but human override is still possible. 
-
-## Level 5
-
-The vehicle executes all the driving functions under all circumstances. This level requires zero human assistance or intervention while achieving complete driving automation.
+| Autonomy Level | Attributes |
+--- | --- 
+| Level 0 | The vehicle controls are entirely manual. The driver performs all driving tasks, such as steering, acceleration, braking, etc |
+| Level 1 | This level is the lowest level of vehicle automation, where the vehicle features a single automated system. This level has a minor level of driving assistance available in the car |
+| Level 2 | With level 2 comes partial driving automation and the essential aspects of ADAS. The vehicle can handle and control steering, acceleration, and braking. The driver can monitor and take control of all the actions |
+| Level 3 | This level introduces conditional driving automation with environmental detection capabilities. The vehicle can perform most driving tasks but still requires manual override |
+| Level 4 | The level of driving automation is higher, with the vehicle executing all operating functions under specific circumstances. Geofencing is a requirement, but human override is still possible |
+| Level 5 | The vehicle executes all the driving functions under all circumstances. This level requires zero human assistance or intervention while achieving complete driving automation |
 
