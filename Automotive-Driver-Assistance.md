@@ -1,3 +1,7 @@
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
+
+
 # Current Scenario of Driver Assistance
 
 Driver assistance in the current era is no longer an idea but a reality in the present generation of vehicles. With level 3 autonomy in play within the automotive industry space, driver assistance is undergoing enhancements that were only a distant dream. The Advanced Driver Assistance System (ADAS) is a capable methodology that is critical in preventing and reducing vehicular accidents. It also counters the severe impacts of unavoidable mishaps and hazards on the road.
