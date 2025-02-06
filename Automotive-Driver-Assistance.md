@@ -64,7 +64,7 @@ Parking vehicles in close corridors is a difficult ask for many drivers. The cha
 
 In addition to front and rear parking sensors, automatic parking assist systems control vehicle steering and take over the complete parking task. Moreover, the entire parking process happens when the driver is outside the vehicle. 
 
-##Glare-free High Beam and Pixel Light
+## Glare-free High Beam and Pixel Light
 
 Glare-free high beam and pixel light use sensors to enable pixel segmentation to redirect vehicle headlights away from other vehicles. This application detects the light of different cars and adjusts the high beams away from them, avoiding temporary blinding. It also avoids the need to dip the high beams on headlights by blocking the light rays that could have bothered other vehicle users.        	
 
@@ -76,7 +76,7 @@ Onboard navigation systems do a remarkable job of guiding drivers through lesser
 
 As indicative of automated valet parking, there is no need for an actual valet to park a vehicle. All the driver/ valet needs to do is activate the functionality remotely, and the cars can park themselves in their designated parking spot after the passengers disembark the vehicle. This newer autonomous vehicle technology uses sensors meshing 5G network communication capabilities with cloud services to manage adequate parking. It evaluates the information obtained from acceleration, braking, and steering to perform and improve the parking operation.   
 
-##Night Vision
+## Night Vision
 
 Night vision systems use an infrared sensor vision array to detect objects emitting heat signatures. The sensor captures the infrared spectrum above the visible light bands and provides a moving image on the dashboard display. They have inbuilt algorithms that help distinguish humans and animals separately.
 
@@ -118,7 +118,7 @@ A warning is issued to get the driver's attention back on driving whenever the d
 
 This combination improves the connection between vehicles and navigation systems, traffic infrastructure, and public transport networks. Present-day automotive communications require high-bandwidth connectivity, network continuity, and swift responses to provide desired outcomes. 
 
-#Futuristic Aspects of ADAS
+# Futuristic Aspects of ADAS
 
 ADAS is a continuously evolving ecosystem that can accommodate various developments. The systems demand higher reliability, cost efficiencies, and shorter development cycles. SAE defines the levels of driving automation according to the developmental processes of driver assistance and vehicle autonomy.
 
@@ -126,11 +126,11 @@ ADAS is a continuously evolving ecosystem that can accommodate various developme
 
 The vehicle controls are entirely manual. The driver performs all driving tasks, such as steering, acceleration, braking, etc.  
 
-##Level 1
+## Level 1
 
 This level is the lowest level of vehicle automation, where the vehicle features a single automated system. This level has a minor level of driving assistance available in the car.  
 
-##Level 2
+## Level 2
 
 With level 2 comes partial driving automation and the essential aspects of ADAS. The vehicle can handle and control steering, acceleration, and braking. The driver can monitor and take control of all the actions.
 
@@ -138,11 +138,11 @@ With level 2 comes partial driving automation and the essential aspects of ADAS.
 
 This level introduces conditional driving automation with environmental detection capabilities. The vehicle can perform most driving tasks but still requires manual override. 
 
-##Level 4
+## Level 4
 
 The level of driving automation is higher, with the vehicle executing all operating functions under specific circumstances. Geofencing is a requirement, but human override is still possible. 
 
-##Level 5
+## Level 5
 
 The vehicle executes all the driving functions under all circumstances. This level requires zero human assistance or intervention while achieving complete driving automation.
 
